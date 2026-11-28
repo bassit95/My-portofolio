@@ -1,4 +1,5 @@
 import { ThemeProvider } from "@/context/ThemeContext";
+import { LanguageProvider } from "@/context/LanguageContext"; // NOUVEAU
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Portrait from "@/components/Portrait";
@@ -13,20 +14,22 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 function App() {
   return (
     <ThemeProvider>
-      <div className="min-h-screen">
-        <Navbar />
-        <main>
-          <Hero />
-          <Portrait />
-          <About />
-          <Stack />
-          <Certifications />
-          <Projects />
-          <Contact />
-        </main>
-        <Footer />
-        <WhatsAppButton />
-      </div>
+      <LanguageProvider> {/* NOUVEAU */}
+        <div className="min-h-screen">
+          <Navbar />
+          <main>
+            <Hero />
+            <Portrait />
+            <About />
+            <Stack />
+            <Certifications />
+            <Projects />
+            <Contact />
+          </main>
+          <Footer />
+          <WhatsAppButton />
+        </div>
+      </LanguageProvider>
     </ThemeProvider>
   );
 }
