@@ -70,7 +70,8 @@ export default function Projects() {
           })}
         </div>
 
-        <div className="grid gap-5 md:grid-cols-12 md:auto-rows-[240px]">
+        {/* CORRECTION ICI : Ajout de auto-rows-[280px] pour le mobile et grid-cols-1 */}
+        <div className="grid grid-cols-1 gap-5 auto-rows-[280px] md:grid-cols-12 md:auto-rows-[240px]">
           {filtered.map((project, i) => (
             <button key={project.id} onClick={() => openProjectModal(project)} className={`group relative overflow-hidden rounded-none border border-slate-200 bg-[#10212b] text-left transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl ${i === 0 ? "md:col-span-6 md:row-span-2" : i < 3 ? "md:col-span-3 md:row-span-2" : "md:col-span-3"} ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`} style={{ transitionDelay: `${i * 80}ms` }}>
               <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
