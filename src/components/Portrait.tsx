@@ -2,7 +2,6 @@ import { useRef, useState } from "react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useTheme } from "@/context/ThemeContext";
 import { useLanguage } from "@/context/LanguageContext";
-import { personalInfo } from "@/data/content";
 
 export default function Portrait() {
   const { ref, visible } = useScrollAnimation();
@@ -11,14 +10,15 @@ export default function Portrait() {
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
   const imgRef = useRef<HTMLDivElement>(null);
 
+  // On gère le texte directement ici selon la langue
   const t = language === "fr" ? {
     title: "Le développeur derrière le code.",
-    desc1: personalInfo.portraitDescription,
+    desc1: "Passionné par le développement web et la cybersécurité, je crée des solutions numériques qui allient performance et élégance.",
     desc2: "Mon double profil — développement Fullstack et culture cybersécurité — me permet de concevoir des applications qui ne sont pas seulement performantes et élégantes, mais aussi robustes face aux menaces modernes.",
     tags: ["Développeur Fullstack", "Cybersécurité", "Étudiant UVCI", "Basé à Abidjan"]
   } : {
     title: "The developer behind the code.",
-    desc1: personalInfo.portraitDescription,
+    desc1: "Passionate about web development and cybersecurity, I create digital solutions that combine performance and elegance.",
     desc2: "My dual profile — Fullstack development and cybersecurity culture — allows me to design applications that are not only high-performing and elegant but also robust against modern threats.",
     tags: ["Fullstack Dev", "Cybersecurity", "UVCI Student", "Based in Abidjan"]
   };

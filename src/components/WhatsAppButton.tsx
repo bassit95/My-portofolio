@@ -1,10 +1,10 @@
-import { personalInfo } from "@/data/content";
+import { profile } from "@/data/profile"; // Import des données fixes
 import { WhatsappIcon } from "@/components/BrandIcons";
 
 export default function WhatsAppButton() {
   return (
     <a
-      href={personalInfo.whatsapp}
+      href={profile.whatsapp} // Utilisation de profile.whatsapp
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contact WhatsApp"
