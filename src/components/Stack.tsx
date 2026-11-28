@@ -26,13 +26,11 @@ export default function Stack() {
     desc: "Chaque technologie représente un nœud de mon environnement de développement.",
     status: "STATUT:",
     allSystems: "TOUS_LES_SYSTÈMES_OPÉRATIONNELS",
-    protocol: "PROTOCOLE_CYBER_ARBOR // PRÊT"
   } : {
     title: "My Tech ecosystem.",
     desc: "Each technology represents a node in my development environment.",
     status: "STATUS:",
     allSystems: "ALL_SYSTEMS_OPERATIONAL",
-    protocol: "CYBER_ARBOR_PROTOCOL // READY"
   };
 
   return (
@@ -110,7 +108,7 @@ export default function Stack() {
 
         <div className="mt-24 flex flex-col gap-4 border-t border-white/10 pt-6 font-mono text-[10px] text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2"><ShieldAlert size={14} className="text-[#00d2c4]" /><span>{t.status} <span className="ml-2 text-[#00d2c4]">{t.allSystems}</span></span></div>
-          <div className="flex items-center gap-2"><ArrowUpRight size={13} /> {t.protocol}</div>
+          <div className="flex items-center gap-2"><ArrowUpRight size={13} /></div>
         </div>
       </div>
 

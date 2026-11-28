@@ -90,3 +90,19 @@ h1, h2, h3, h4, h5, h6 {
   height: 1px;
   background: #ae9775;
 }
+
+/* Animation pour la Stack Technique du Hero */
+@keyframes glowRed {
+  0%, 100% {
+    color: #ef4444; /* Rouge de base */
+    text-shadow: 0 0 8px rgba(239, 68, 68, 0.4), 0 0 12px rgba(239, 68, 68, 0.2);
+  }
+  50% {
+    color: #f87171; /* Rouge plus clair */
+    text-shadow: 0 0 15px rgba(239, 68, 68, 0.8), 0 0 25px rgba(239, 68, 68, 0.5);
+  }
+}
+
+.animate-glow-red {
+  animation: glowRed 2s ease-in-out infinite;
+}
